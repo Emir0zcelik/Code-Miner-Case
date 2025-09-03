@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 520cb52fce66a435e8cf8231bf0ad665
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248298
+  packageName: Geolocation for WebGL
+  packageVersion: 1.0
+  assetPath: Assets/SK_Geolocator/Documentation - SK Geolocation.pdf
+  uploadId: 566522

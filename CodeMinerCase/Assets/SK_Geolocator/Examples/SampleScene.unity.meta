@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 55c94244233864300bc84f6006e707cb
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248298
+  packageName: Geolocation for WebGL
+  packageVersion: 1.0
+  assetPath: Assets/SK_Geolocator/Examples/SampleScene.unity
+  uploadId: 566522

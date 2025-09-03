@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 3f5bf9af8e1bb463789a25c22e90dcb2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248298
+  packageName: Geolocation for WebGL
+  packageVersion: 1.0
+  assetPath: Assets/SK_Geolocator/Examples/GeolocationText.cs
+  uploadId: 566522

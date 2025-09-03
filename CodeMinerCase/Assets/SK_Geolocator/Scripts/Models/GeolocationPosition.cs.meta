@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 5b4447b02602c4710b8fcd9143766158
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248298
+  packageName: Geolocation for WebGL
+  packageVersion: 1.0
+  assetPath: Assets/SK_Geolocator/Scripts/Models/GeolocationPosition.cs
+  uploadId: 566522
